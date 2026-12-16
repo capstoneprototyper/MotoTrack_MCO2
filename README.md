@@ -1,4 +1,4 @@
-# MotoTrack — IoT Motorcycle Tracking & Anti-Theft System (CS403 MCO2)
+# MotoTrack — IoT Motorcycle Anti-Theft System (CS403 MCO2)
 
 **MotoTrack** is an IoT-based real-time motorcycle tracking and anti-theft monitoring system that combines an **ESP8266 TX/RX hardware unit**, a **cloud-hosted Google Apps Script & Firebase backend**, and a **native Android application** built with Kotlin and Jetpack Compose. Designed as a zero-subscription alternative to commercial GPS trackers, MotoTrack provides live GPS tracking, movement/vibration detection, location history logging, and instant push notifications.
 
